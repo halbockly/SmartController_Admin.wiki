@@ -1,5 +1,4 @@
-
-sudo apt install nginx-full
+`sudo apt install nginx-full
 sudo apt install python3-pip python3-dev
 sudo apt install virtualenv
 
@@ -74,3 +73,4 @@ sudo rm -f /etc/nginx/sites-enabled/default
 sudo nginx -t
 
 sudo systemctl restart nginx
+`
